@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Game Developer: MCP for Unity, Unreal and Godot is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ai-game.dev/
+AI Game Developer provides a multi-channel platform (MCP) that enables game developers using Unity, Unreal Engine, and Godot to integrate AI-driven features such as procedural content generation, adaptive NPC behavior, and real-time analytics. The platform offers SDKs, cloud services, and tooling to streamline AI model deployment within games, supporting both indie creators and large studios. It emphasizes easy integration, cross‑engine compatibility, and scalable performance for modern game development pipelines.
+
+**Areas:** AI agent · Game development · Engine plugins · Desktop app · Open source · Pricing plans
+
+## AI Game Developer: MCP for Unity, Unreal and Godot on APIs.io
+
+Everything profiled for AI Game Developer: MCP for Unity, Unreal and Godot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ai-game-dev/](https://apis.io/providers/ai-game-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [AI Game Developer API](https://apis.io/apis/ai-game-dev/ai-game-developer-api/) — API platform for integrating AI features into Unity, Unreal and Godot games. Documentation at the Quickstart page.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AI Game Developer: MCP for Unity, Unreal and Godot Authentication](https://apis.io/security/ai-game-dev/ai-game-dev-authentication/)
+- [AI Game Developer: MCP for Unity, Unreal and Godot Domain Security](https://apis.io/security/ai-game-dev/ai-game-dev-domain-security/)
+- [AI Game Developer: MCP for Unity, Unreal and Godot Vulnerability Disclosure](https://apis.io/security/ai-game-dev/ai-game-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AI Game Developer: MCP for Unity, Unreal and Godot Plans Pricing](https://apis.io/plans/ai-game-dev/ai-game-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ai-game.dev/)
+- [Documentation](https://ai-game.dev/docs)
+- [Getting started](https://ai-game.dev/docs/quickstart)
+- [Pricing](https://ai-game.dev/pricing)
+- [Changelog](https://ai-game.dev/releases)
+- [Blog](https://ai-game.dev/blog)
+- [Trust centre](https://ai-game.dev/trust)
+- [Terms of service](https://ai-game.dev/legal/terms)
+- [Privacy policy](https://ai-game.dev/legal/privacy)
+- [GitHub](https://github.com/IvanMurzak)
+
+## API Evangelist rating
+
+**Kin Score 35.7** — thin · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 65.5 |
+
+**Agent readiness 24.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ai-game-dev/](https://apis.io/providers/ai-game-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AI Game Developer: MCP for Unity, Unreal and Godot: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ai-game-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
